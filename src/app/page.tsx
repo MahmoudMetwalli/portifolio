@@ -21,15 +21,25 @@ export default function Home() {
   const experiences = [
     {
       title: "Senior Backend Engineer",
-      company: "EduMarket",
-      duration: "Feb 2026 – Present",
+      company: "Intella",
+      duration: "Aug 2026 – Present",
       details: [
-        "Own core services for a bilingual (AR/EN) multi-vendor education marketplace connecting parents with nurseries, schools, tutors, and transportation providers — a CQRS + hexagonal (DDD) modular monolith across 58 NestJS modules (GraphQL + REST).",
-        "Drove a data-layer and architecture rebuild that lifted throughput 6.8× (4.85 → 32.8 req/s) and cut p95 latency ~6× (60s → 9.9s) under 300 concurrent users, dropping the HTTP failure rate from 79.5% to ~0%.",
-        "Diagnosed bottlenecks with pg_stat_statements and eliminated unindexed sequential scans and N+1 fan-out — top queries fell from 6–15s to sub-millisecond — via targeted read-path indexes, DataLoader batching, and tag-based Redis query caching (99.9% cache-hit rate).",
-        "Restored previously failing enrollment and wallet flows from 0% to 100% success under load, and removed all circular module dependencies (41 → 0), enforced by dependency-cruiser + circular-dep pre-commit/pre-push gates.",
-        "Integrate Kashier and Paymob payment gateways behind cockatiel circuit breakers, alongside wallet and installment/financing modules.",
-        "Safeguard reliability with 3,000+ automated tests across 428 suites (Jest, Testcontainers) and a 23-scenario k6 load-testing suite run against a 1,000,000-user seeded dataset (20→200 RPS spike, 15 RPS/45-min soak), with Sentry/Prometheus/Loki observability.",
+        "Backend engineer on Intella CX, an AI conversation-analytics platform (Python, FastAPI, GraphQL, PostgreSQL).",
+        "Got up to speed quickly on a new domain, working across the whole platform.",
+        "Worked with DevOps, AI, frontend, and product teams, and presented performance and cost findings to leadership in written reports with clear trade-offs and recommendations.",
+      ],
+    },
+    {
+      title: "Senior Backend Engineer",
+      company: "EduMarket",
+      duration: "Feb 2026 – Aug 2026",
+      details: [
+        "Owned core services for a bilingual (AR/EN) multi-vendor education marketplace connecting parents with nurseries, schools, tutors, and transportation providers — a CQRS + DDD modular monolith of 58 NestJS modules (GraphQL + REST).",
+        "Drove a performance rebuild that lifted throughput 6.8× and cut p95 latency ~6× under 300 concurrent users, taking the failure rate from 79.5% to ~0%.",
+        "Cut the slowest database queries from 6–15s to under a millisecond by adding indexes, batching N+1 queries, and caching hot reads in Redis (99.9% hit rate).",
+        "Restored failing enrollment and wallet flows to 100% success under load, and removed all 41 circular module dependencies.",
+        "Integrated Kashier and Paymob payments with circuit breakers, alongside wallet and installment modules.",
+        "Protected releases with 3,000+ automated tests and load tests against a 1M-user dataset.",
       ],
     },
     {
@@ -37,11 +47,11 @@ export default function Home() {
       company: "Vconnct",
       duration: "March 2025 – Feb 2026",
       details: [
-        "Implemented real-time video/audio communication using WebRTC, reliably supporting up to 80 concurrent participants.",
-        "Integrated backend with a dedicated SFU to manage signaling, achieving 25% lower latency and 99.7% connection success.",
-        "Built in-meeting chat module with WebSockets for real-time messaging, typing indicators, and user presence.",
-        "Designed persistent message storage powered by RabbitMQ handling 15k-20k messages/day with <150ms delivery.",
-        "Implemented live transcription pipeline using WebSocket streaming to AI service with 1-2 second latency.",
+        "Built real-time video/audio meetings on WebRTC supporting up to 80 participants.",
+        "Integrated the backend with a media server (SFU), cutting latency 25% and reaching 99.7% connection success.",
+        "Built in-meeting chat with real-time messaging, typing indicators, and presence.",
+        "Built message persistence handling 15–20K messages/day with <150ms delivery.",
+        "Built live transcription with 1–2 second latency.",
       ],
     },
     {
@@ -49,11 +59,11 @@ export default function Home() {
       company: "Ramses International LLC",
       duration: "April 2024 – March 2025",
       details: [
-        "Designed and built scalable microservices handling peak loads of 2K+ RPS with 99.9% uptime.",
-        "Introduced event-driven architecture using RabbitMQ, reducing synchronous blocking calls by ~70%.",
-        "Built MQTT-based real-time communication layer supporting 5K+ concurrent IoT devices with <500ms latency.",
-        "Engineered co-working space reservation system with distributed locks, handling 1K+ daily bookings.",
-        "Added comprehensive logging and distributed tracing, reducing incident debugging time by 60%.",
+        "Built microservices handling 2K+ RPS at peak with 99.9% uptime.",
+        "Moved services to asynchronous messaging, cutting blocking synchronous calls ~70%.",
+        "Built a real-time messaging layer for 5K+ concurrent IoT devices with <500ms latency.",
+        "Built a co-working space booking system handling 1K+ bookings a day.",
+        "Added logging and distributed tracing, cutting incident debugging time 60%.",
       ],
     },
     {
@@ -61,11 +71,11 @@ export default function Home() {
       company: "TLC Care Services",
       duration: "March 2022 – March 2024",
       details: [
-        "Modernized legacy codebase for a 10K MAU app, reducing critical bugs by 40% and API latency by 45%.",
-        "Designed and rolled out two major versioned REST APIs (v2 & v3) with zero-downtime deployments.",
-        "Built 40+ high-traffic REST APIs handling 5M+ daily requests at 99.99% uptime.",
-        "Developed interactive analytics dashboards processing 100M+ data points monthly.",
-        "Collaborated with an 8-person frontend team, accelerating feature delivery by 25%.",
+        "Modernized a legacy codebase for a 10K MAU app, cutting critical bugs 40% and API latency 45%.",
+        "Shipped two major API versions (v2, v3) with zero downtime.",
+        "Built 40+ APIs serving 5M+ requests a day at 99.99% uptime.",
+        "Built analytics dashboards processing 100M+ data points a month.",
+        "Worked with an 8-person frontend team, speeding up feature delivery 25%.",
       ],
     },
   ];
@@ -146,22 +156,13 @@ export default function Home() {
             transition={{ duration: 0.8 }}
           >
             <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-              Results-driven Senior Backend Engineer with 4+ years of experience
-              owning and scaling high-traffic consumer applications. Proven
-              track record of modernizing legacy codebases, reducing critical
-              bugs by 40%, cutting API latency by 45%, and delivering
-              zero-downtime major API version upgrades while maintaining 100%
-              backward compatibility and 99.99% uptime. Specialized in building
-              and optimizing REST APIs, secure payment/auth integrations, and
-              analytics systems processing. Excel at cross-functional
-              collaboration across time zones, consistently achieving 100%
-              on-time delivery and faster release cycles.
+              Senior Backend Engineer with 4+ years building and scaling backend systems in Node.js (NestJS, Express.js) and Python (FastAPI). Currently on Intella CX, an LLM-powered conversation-analytics platform; previously drove a performance rebuild of a multi-vendor education marketplace that lifted throughput 6.8× and cut p95 latency ~6×. Track record of modernizing legacy codebases, cutting critical bugs 40% and API latency 45%, and shipping zero-downtime API upgrades at 99.99% uptime. Specialized in REST/GraphQL APIs, CQRS, asynchronous processing, and payment integrations.
             </p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
               <div className="flex items-center gap-2 bg-green-50 dark:bg-green-900/30 px-3 py-2 sm:px-4 sm:py-2 rounded-lg">
                 <FaAward className="text-green-600 dark:text-green-400 text-sm sm:text-base" />
                 <span className="text-green-800 dark:text-green-300 font-semibold text-sm sm:text-base">
-                  Software Engineer
+                  Senior Backend Engineer
                 </span>
               </div>
             </div>
@@ -199,10 +200,10 @@ export default function Home() {
             description="Education Services Marketplace • NestJS / GraphQL / PostgreSQL"
             details={[
               "Bilingual (AR/EN) multi-vendor marketplace for nurseries, schools, tutors & transportation",
-              "CQRS + hexagonal modular monolith with tactical DDD across 58 domain modules",
-              "6.8× throughput & ~6× lower p95 latency after a data-layer rebuild (79.5% → ~0% failures under load)",
-              "Event-driven via AWS SQS/RabbitMQ, with Redis-backed caching & invalidation",
-              "Kashier/Paymob payments behind circuit breakers, plus wallet & installments",
+              "CQRS + DDD modular monolith of 58 domain modules",
+              "6.8× throughput & ~6× lower p95 latency after a performance rebuild",
+              "Failures under load cut from 79.5% to ~0%",
+              "Kashier/Paymob payments, wallet & installments",
             ]}
             featured={true}
           />

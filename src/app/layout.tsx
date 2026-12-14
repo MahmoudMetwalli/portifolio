@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Mahmoud Metwalli - Portfolio",
   description:
-    "Portfolio of Mahmoud Metwalli, Backend Engineer and Pharmacist.",
+    "Portfolio of Mahmoud Metwalli, Senior Backend Engineer (Node.js / TypeScript, Python).",
 };
 
 export default function RootLayout({
